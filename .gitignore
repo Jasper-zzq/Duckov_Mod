@@ -1,0 +1,25 @@
+# Build results
+bin/
+obj/
+*.dll
+*.pdb
+
+# Rider
+.idea/
+*.DotSettings.user
+
+# Decompiled game code (for reference only)
+GameReference/*.cs
+GameReference/**/*.cs
+!GameReference/README.md
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# macOS
+.DS_Store
+
+
+
